@@ -24,13 +24,12 @@
         ]
     },
     "checkver": {
-        "url": "https://registry.npmjs.org/caelo/latest",
-        "jsonpath": "$.version"
+        "github": "https://github.com/arthi-arumugam-git/caelo"
     },
     "autoupdate": {
-        "url": "https://registry.npmjs.org/caelo/-/caelo-$version.tgz"
+        "url": "https://github.com/arthi-arumugam-git/caelo/releases/download/v$version/caelo-$version.tgz"
     },
-    "url": "https://registry.npmjs.org/caelo/-/caelo-0.1.6.tgz",
+    "url": "https://github.com/arthi-arumugam-git/caelo/releases/download/v0.1.6/caelo-0.1.6.tgz",
     "hash": "cabb713fb913540220cb56d02c46447f8bd226dff1ab59b26fd824039087c167",
     "extract_dir": "package"
 }
