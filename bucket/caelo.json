@@ -1,5 +1,5 @@
 {
-    "version": "0.1.4",
+    "version": "0.1.5",
     "description": "Caelo: free, local developer security scanner for AI-built products. Finds exposed keys, browser-leaked secrets, open Firebase or Supabase rules, and committed .env files. CLI plus MCP server.",
     "homepage": "https://caelo.sh",
     "license": "MIT",
@@ -30,7 +30,7 @@
     "autoupdate": {
         "url": "https://registry.npmjs.org/caelo/-/caelo-$version.tgz"
     },
-    "url": "https://registry.npmjs.org/caelo/-/caelo-0.1.4.tgz",
-    "hash": "7539b97d39f81b726bac4acff6a1b166f9887e2c32f40d6704270583e675aa7c",
+    "url": "https://registry.npmjs.org/caelo/-/caelo-0.1.5.tgz",
+    "hash": "ff770e5bd4fa711898571eda9da750566920f261614f22f10e1b1facc2831569",
     "extract_dir": "package"
 }
